@@ -1,0 +1,7 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {"Effect": "Allow", "Action": "iot:Connect", "Resource": "arn:aws:iot:ap-northeast-1:AWS_ACCOUNT_ID:client/knock-publisher"},
+    {"Effect": "Allow", "Action": "iot:Publish", "Resource": "arn:aws:iot:ap-northeast-1:AWS_ACCOUNT_ID:topic/knock/data"}
+  ]
+}

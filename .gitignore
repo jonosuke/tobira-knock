@@ -1,0 +1,12 @@
+# 証明書と秘密鍵
+certs/
+*.pem
+*.key
+arn-client-*
+
+# 環境変数
+.env
+
+# Python
+.venv/
+__pycache__/
