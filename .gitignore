@@ -3,6 +3,7 @@ certs/
 *.pem
 *.key
 arn-client-*
+*.zip
 
 # 環境変数
 .env

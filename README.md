@@ -31,8 +31,7 @@ publisher と subscriber は、どちらも AWS へ外向きに TCP 8883 番で�
 
 ## 必要なもの
 
-- Python 3.13
-- [uv](https://docs.astral.sh/uv/)（仮想環境の作成に使います）
+- Python 3.13（仮想環境は、Python 標準の `venv` で作ります）
 - AWS CLI と、AWS IoT を操作できる権限（構築時だけ。試すだけなら `AWSIoTFullAccess`）
 
 ## 環境構築
@@ -92,9 +91,12 @@ publisher と subscriber は、どちらも AWS へ外向きに TCP 8883 番で�
 送信側と受信側、それぞれのマシンで行います。
 
 ```sh
-uv venv --python 3.13 .venv
-uv pip install -r requirements.txt
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
+
+Windows では、2 行目を `.venv\Scripts\activate` に読み替えます。Raspberry Pi OS などで `python3 -m venv` がエラーになる場合は、先に `sudo apt install python3-venv` を実行します。
 
 ライブラリは `.venv` の中だけに入るので、マシンのほかの Python 環境には影響しません。
 
